@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student attendance | Attendly</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="css/component.css">
+</head>
+
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#home"><span>Attend</span><b>ly</b></a>
+      <p class="nav-label">MY SPACE</p>
+      <nav>
+        <a class="nav-item active" href="#">◷ <span>My attendance</span></a>
+        <a class="nav-item" href="#">▤ <span>Justifications</span></a>
+        <a class="nav-item" href="#">♙ <span>My profile</span></a>
+      </nav>
+      <div class="sidebar-bottom"><span class="help-icon">?</span>
+        <div><strong>Need help?</strong><small>Visit the help center</small></div>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <div class="breadcrumbs">Dashboard <span>/</span> <strong>My attendance</strong></div>
+        <div class="top-actions"><span class="admin-avatar">LB</span>
+          <div><strong>Lina Benali</strong><small>Student account</small></div>
+        </div>
+      </header>
+
+      <div class="page-content">
+        <div class="page-heading">
+          <div>
+            <p class="eyebrow">MY ATTENDANCE</p>
+            <h1>Attendance overview</h1>
+            <p class="subtitle">Track your attendance, sessions, and absence requests.</p>
+          </div>
+        </div>
+
+        <section class="profile-card">
+          <div class="student-panel">
+            <div>
+              <div class="avtar">
+                <div class="student-avatar">LB</div>
+                <div class="student-info">
+                  <h2>Mohamed ElBarrah</h2>
+                  <p>Student ID <strong>ST-2048</strong></p>
+                </div>
+              </div>
+              <div class="student-meta">
+                <div><span>DEPARTMENT</span><strong>Web Development</strong></div>
+                <div><span>ACADEMIC YEAR</span><strong>2026–2027</strong></div>
+              </div>
+            </div>
+          </div>
+          <div class="score-panel">
+            <div class="section-caption">ATTENDANCE SCORE </div>
+            <div class="score-line"><strong>96.5<span>%</span></strong></div>
+            <div class="progress-track"><span></span></div>
+            <div class="score-foot"><span>Attendance rate</span><strong>Good standing</strong></div>
+          </div>
+        </section>
+
+        <section class="detail-card">
+          <div class="tabs" role="tablist">
+            <a class="tab selected" href="#overview">Overview</a><a class="tab" href="#justifications">Justifications
+              <span class="tab-count">2</span></a><a class="tab" href="#history">History</a><a class="tab"
+              href="#requests">Requests</a>
+          </div>
+          <div id="overview" class="overview-content">
+            <section class="current-session">
+
+              <div class="current-copy"><span class="live-label"><i></i> IN PROGRESS</span>
+                <h2>Front-end Development</h2>
+                <p>Class A · Room 204 · Instructor: Amine K.</p>
+              </div>
+              <div class="session-time"><span>SESSION TIME</span><strong>09:00 <em>—</em> 11:15</strong></div>
+              <div class="time-left"><span>TIME REMAINING</span><strong>01<span>h</span> 24<span>m</span></strong></div>
+            </section>
+
+            <section class="calendar-section">
+              <div class="section-heading">
+                <div>
+                  <h2>Attendance calendar</h2>
+                  <p>Daily overview of scheduled sessions and attendance.</p>
+                </div>
+                <div class="month-picker"><button>‹</button><strong>November
+                    2026</strong><button>›</button></div>
+              </div>
+              <div class="calendar-days">
+                <span class="weekday">MON</span><span class="weekday">TUE</span><span class="weekday">WED</span><span
+                  class="weekday">THU</span><span class="weekday">FRI</span><span class="weekday">SAT</span><span
+                  class="weekday">SUN</span>
+                <div class="day outside"><span class="day-number">26</span></div>
+                <div class="day outside"><span class="day-number">27</span></div>
+                <div class="day outside"><span class="day-number">28</span></div>
+                <div class="day outside"><span class="day-number">29</span></div>
+                <div class="day outside"><span class="day-number">30</span></div>
+                <div class="day outside"><span class="day-number">31</span></div>
+                <div class="day no-session"><span class="day-number">1</span></div>
+                <div class="day global-present"><span class="day-number">2</span><span class="session-marks"><i
+                      class="present"></i><i class="present"></i><i class="present"></i></span></div>
+                <div class="day global-mixed"><span class="day-number">3</span><span class="session-marks"><i
+                      class="present"></i><i class="late"></i><i class="present"></i></span></div>
+                <div class="day global-absence"><span class="day-number">4</span><span class="session-marks"><i
+                      class="present"></i><i class="absent"></i><i class="present"></i></span></div>
+                <div class="day global-present"><span class="day-number">5</span><span class="session-marks"><i
+                      class="present"></i><i class="present"></i><i class="present"></i></span></div>
+                <div class="day global-mixed"><span class="day-number">6</span><span class="session-marks"><i
+                      class="late"></i><i class="present"></i><i class="present"></i></span></div>
+                <div class="day no-session"><span class="day-number">7</span></div>
+                <div class="day no-session"><span class="day-number">8</span></div>
+                <div class="day global-present"><span class="day-number">9</span><span class="session-marks"><i
+                      class="present"></i><i class="present"></i><i class="present"></i></span></div>
+                <div class="day global-mixed"><span class="day-number">10</span><span class="session-marks"><i
+                      class="present"></i><i class="present"></i><i class="late"></i></span></div>
+                <div class="day global-present"><span class="day-number">11</span><span class="session-marks"><i
+                      class="present"></i><i class="present"></i><i class="present"></i></span></div>
+                <div class="day global-absence"><span class="day-number">12</span><span class="session-marks"><i
+                      class="present"></i><i class="absent"></i><i class="present"></i></span></div>
+                <div class="day global-present"><span class="day-number">13</span><span class="session-marks"><i
+                      class="present"></i><i class="present"></i><i class="present"></i></span></div>
+                <div class="day no-session"><span class="day-number">14</span></div>
+                <div class="day no-session"><span class="day-number">15</span></div>
+                <div class="day global-present"><span class="day-number">16</span><span class="session-marks"><i
+                      class="present"></i><i class="present"></i><i class="present"></i></span></div>
+                <div class="day global-present"><span class="day-number">17</span><span class="session-marks"><i
+                      class="present"></i><i class="present"></i><i class="present"></i></span></div>
+                <div class="day today global-mixed"><span class="day-number">18</span><span class="session-marks"><i
+                      class="present"></i><i class="late"></i><i class="upcoming"></i></span></div>
+                <div class="day global-present"><span class="day-number">19</span><span class="session-marks"><i
+                      class="present"></i><i class="present"></i><i class="present"></i></span></div>
+                <div class="day global-mixed"><span class="day-number">20</span><span class="session-marks"><i
+                      class="present"></i><i class="present"></i><i class="late"></i></span></div>
+                <div class="day no-session"><span class="day-number">21</span></div>
+                <div class="day no-session"><span class="day-number">22</span></div>
+                <div class="day global-present"><span class="day-number">23</span><span class="session-marks"><i
+                      class="present"></i><i class="present"></i><i class="present"></i></span></div>
+                <div class="day global-absence"><span class="day-number">24</span><span class="session-marks"><i
+                      class="present"></i><i class="absent"></i><i class="present"></i></span></div>
+                <div class="day global-present"><span class="day-number">25</span><span class="session-marks"><i
+                      class="present"></i><i class="present"></i><i class="present"></i></span></div>
+                <div class="day global-mixed"><span class="day-number">26</span><span class="session-marks"><i
+                      class="late"></i><i class="present"></i><i class="present"></i></span></div>
+                <div class="day global-present"><span class="day-number">27</span><span class="session-marks"><i
+                      class="present"></i><i class="present"></i><i class="present"></i></span></div>
+                <div class="day no-session"><span class="day-number">28</span></div>
+                <div class="day no-session"><span class="day-number">29</span></div>
+                <div class="day global-present"><span class="day-number">30</span><span class="session-marks"><i
+                      class="present"></i><i class="present"></i><i class="present"></i></span></div>
+                <div class="day outside"><span class="day-number">1</span></div>
+                <div class="day outside"><span class="day-number">2</span></div>
+                <div class="day outside"><span class="day-number">3</span></div>
+                <div class="day outside"><span class="day-number">4</span></div>
+                <div class="day outside"><span class="day-number">5</span></div>
+                <div class="day outside"><span class="day-number">6</span></div>
+              </div>
+              <div class="legend"><span><i class="legend-box present"></i>Present</span><span><i
+                    class="legend-box late"></i>Late</span><span><i class="legend-box absent"></i>Absent</span><span><i
+                    class="legend-box upcoming"></i>Upcoming</span><span><i class="legend-box none"></i>No
+                  session</span></div>
+            </section>
+
+            <section class="history-section" id="history">
+              <div class="section-heading history-heading">
+                <div>
+                  <h2>Attendance history</h2>
+                  <p>Session-by-session attendance record.</p>
+                </div><button class="filter-button">All statuses</button>
+              </div>
+              <div class="table-wrap">
+                <table class="session-history">
+                  <thead>
+                    <tr>
+                      <th>DATE</th>
+                      <th>SESSION</th>
+                      <th>DURATION</th>
+                      <th>STATUS</th>
+                      <th>ACTION</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td rowspan="3" class="date-cell"><strong>Wednesday, Nov 18</strong><small>Today</small></td>
+                      <td>Session 1</td>
+                      <td>09:00–11:15</td>
+                      <td><span class="attendance-status present"><i></i>Present</span></td>
+                      <td><a class="action-link" href="#">View details</a></td>
+                    </tr>
+                    <tr>
+                      <td>Session 2</td>
+                      <td>11:30–13:50</td>
+                      <td><span class="attendance-status late"><i></i>Late</span></td>
+                      <td><a class="action-link" href="#">View details</a></td>
+                    </tr>
+                    <tr>
+                      <td>Session 3</td>
+                      <td>14:50–17:00</td>
+                      <td><span class="attendance-status pending"><i></i>Upcoming</span></td>
+                      <td>—</td>
+                    </tr>
+                    <tr>
+                      <td rowspan="3" class="date-cell"><strong>Tuesday, Nov 17</strong></td>
+                      <td>Session 1</td>
+                      <td>09:00–11:15</td>
+                      <td><span class="attendance-status present"><i></i>Present</span></td>
+                      <td><a class="action-link" href="#">View details</a></td>
+                    </tr>
+                    <tr>
+                      <td>Session 2</td>
+                      <td>11:30–13:50</td>
+                      <td><span class="attendance-status present"><i></i>Present</span></td>
+                      <td><a class="action-link" href="#">View details</a></td>
+                    </tr>
+                    <tr>
+                      <td>Session 3</td>
+                      <td>14:50–17:00</td>
+                      <td><span class="attendance-status present"><i></i>Present</span></td>
+                      <td><a class="action-link" href="#">View details</a></td>
+                    </tr>
+                    <tr>
+                      <td rowspan="3" class="date-cell"><strong>Monday, Nov 16</strong></td>
+                      <td>Session 1</td>
+                      <td>09:00–11:15</td>
+                      <td><span class="attendance-status present"><i></i>Present</span></td>
+                      <td><a class="action-link" href="#">View details</a></td>
+                    </tr>
+                    <tr>
+                      <td>Session 2</td>
+                      <td>11:30–13:50</td>
+                      <td><span class="attendance-status absent"><i></i>Absent</span></td>
+                      <td><a class="action-link" href="#">Add justification</a></td>
+                    </tr>
+                    <tr>
+                      <td>Session 3</td>
+                      <td>14:50–17:00</td>
+                      <td><span class="attendance-status present"><i></i>Present</span></td>
+                      <td><a class="action-link" href="#">View details</a></td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <div class="table-footer">Showing 3 of 24 attendance days <a href="#">View full history →</a></div>
+            </section>
+          </div>
+          <div class="placeholder-panels">
+            <section id="justifications">
+              <h2>Justifications</h2>
+              <p>Review submitted absence justifications.</p>
+            </section>
+            <section id="requests">
+              <h2>Attendance requests</h2>
+              <p>Manage requests for absence or lateness authorization.</p>
+            </section>
+          </div>
+        </section>
+        <footer>© 2026 Attendly <span>Attendance management system.</span></footer>
+      </div>
+    </main>
+  </div>
+</body>
+
+</html>
