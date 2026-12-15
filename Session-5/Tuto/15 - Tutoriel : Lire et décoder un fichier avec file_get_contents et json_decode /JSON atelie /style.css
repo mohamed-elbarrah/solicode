@@ -1,0 +1,94 @@
+* {
+  margin: 0;
+}
+
+.list-books {
+  background-color: antiquewhite;
+  padding: 30px 8px;
+  margin-top: 30px;
+}
+
+.ma-biblio-title,
+.ma-biblio-des,
+.catigory-title {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.container {
+  max-width: 800px;
+  margin: auto;
+}
+
+.books {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.book {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: white;
+  padding: 8px;
+  border-radius: 8px;
+}
+
+.global-info span {
+  color: rgb(110, 110, 110);
+}
+.icon {
+  background-color: rgb(195, 226, 255);
+  padding: 4px;
+  border-radius: 8px;
+}
+.global-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.status {
+  height: 30px;
+  border: none;
+  border-radius: 50px;
+  padding: 8px 16px;
+}
+.disponible {
+  background-color: rgb(194, 255, 194);
+  color: green;
+}
+.on-print {
+  background-color: rgb(255, 225, 183);
+  color: rgb(214, 125, 0);
+}
+
+.global-statistics {
+  display: flex;
+  gap: 60px;
+  align-items: center;
+  justify-content: center;
+  margin-top: 20px;
+  margin-bottom: 30px;
+}
+.statistique {
+  text-align: center;
+  background-color: rgb(220, 220, 220);
+  padding: 8px 20px;
+  border-radius: 8px;
+}
+.categories-statistics {
+  display: flex;
+  gap: 60px;
+  margin-top: 10px;
+  align-items: center;
+  justify-content: center;
+}
+
+.catigory {
+  text-align: center;
+  background-color: rgb(220, 220, 220);
+  padding: 8px 20px;
+  border-radius: 8px;
+}

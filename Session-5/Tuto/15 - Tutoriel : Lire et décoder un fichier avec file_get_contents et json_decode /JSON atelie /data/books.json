@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "titre": "L'Étranger",
+    "auteur": "Albert Camus",
+    "annee_publicstion": 1942,
+    "categorie": "Roman",
+    "disponibilite": true
+  },
+  {
+    "id": 2,
+    "titre": "Le Petit Prince",
+    "auteur": "Antoine de Saint-Exupéry",
+    "annee_publicstion": 1943,
+    "categorie": "Fiction",
+    "disponibilite": false
+  },
+  {
+    "id": 3,
+    "titre": "La Vérité sur l'Affaire Harry Quebert",
+    "auteur": "Joël Dicker",
+    "annee_publicstion": 2012,
+    "categorie": "Thriller",
+    "disponibilite": true
+  },
+  {
+    "id": 4,
+    "titre": "Chanson douce",
+    "auteur": "Leïla Slimani",
+    "annee_publicstion": 2016,
+    "categorie": "Thriller",
+    "disponibilite": true
+  },
+  {
+    "id": 5,
+    "titre": "Changer l'eau des fleurs",
+    "auteur": "Valérie Perrin",
+    "annee_publicstion": 2018,
+    "categorie": "Roman",
+    "disponibilite": false
+  },
+  {
+    "id": 6,
+    "titre": "L'Anomalie",
+    "auteur": "Hervé Le Tellier",
+    "annee_publicstion": 2020,
+    "categorie": "Fiction",
+    "disponibilite": true
+  },
+  {
+    "id": 7,
+    "titre": "La Plus Secrète Mémoire des hommes",
+    "auteur": "Mohamed Mbougar Sarr",
+    "annee_publicstion": 2021,
+    "categorie": "Roman",
+    "disponibilite": false
+  },
+  {
+    "id": 8,
+    "titre": "Vivre vite",
+    "auteur": "Brigitte Giraud",
+    "annee_publicstion": 2022,
+    "categorie": "Roman",
+    "disponibilite": true
+  },
+  {
+    "id": 9,
+    "titre": "Veiller sur elle",
+    "auteur": "Jean-Baptiste Andrea",
+    "annee_publicstion": 2023,
+    "categorie": "Roman",
+    "disponibilite": true
+  },
+  {
+    "id": 10,
+    "titre": "Les Yeux de Mona",
+    "auteur": "Thomas Schlesser",
+    "annee_publicstion": 2024,
+    "categorie": "Fiction",
+    "disponibilite": false
+  }
+]
