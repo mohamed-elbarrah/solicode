@@ -17,6 +17,43 @@ p {
   margin-bottom: 50px;
 }
 
+.statistics-section {
+  margin-bottom: 32px;
+}
+
+.statistics-section h2 {
+  margin-bottom: 14px;
+}
+
+.statistics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.statistic-card {
+  flex: 1 1 160px;
+  padding: 18px;
+  border: 1px solid rgb(220, 220, 220);
+  border-radius: 10px;
+  background-color: #f7f9fc;
+}
+
+.statistic-card span,
+.statistic-card strong {
+  display: block;
+}
+
+.statistic-card span {
+  margin-bottom: 8px;
+  color: #59616b;
+}
+
+.statistic-card strong {
+  color: #202a35;
+  font-size: 1.25rem;
+}
+
 .projects {
   display: flex;
   flex-wrap: wrap;

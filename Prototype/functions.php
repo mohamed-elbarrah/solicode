@@ -17,3 +17,31 @@ function get_projects()
 
     return $projects;
 }
+
+function count_categories($projects)
+{
+    $categories = [];
+
+    foreach ($projects as $project) {
+        $categories[$project['category']] = true;
+    }
+
+    return count($categories);
+}
+
+function count_projects_by_category($projects)
+{
+    $categoryCounts = [];
+
+    foreach ($projects as $project) {
+        $category = $project['category'];
+
+        if (!isset($categoryCounts[$category])) {
+            $categoryCounts[$category] = 0;
+        }
+
+        $categoryCounts[$category]++;
+    }
+
+    return $categoryCounts;
+}
