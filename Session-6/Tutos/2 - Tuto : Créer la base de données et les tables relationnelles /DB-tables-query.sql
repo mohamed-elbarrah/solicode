@@ -11,7 +11,8 @@ CREATE TABLE IF NOT EXISTS utilisateurs (
   mot_de_passe VARCHAR(255) NOT NULL
 );
 
--- create authors table
+-- -- create author
+INSERT INTO auteurs (nom, prenom,image_profil) VALUES ('Ali', 'Madani','author.jpg');create authors table
 CREATE TABLE IF NOT EXISTS auteurs (
   id INT AUTO_INCREMENT PRIMARY KEY,
   nom VARCHAR(50) NOT NULL,
